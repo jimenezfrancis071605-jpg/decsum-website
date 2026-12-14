@@ -40,7 +40,8 @@
     .hero p { font-size: 18px; color: #E0E7FF; max-width: 680px; margin-bottom: 34px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
     .btn-white { background: #fff; color: var(--dcs-navy); padding: 13px 26px; border-radius: 8px; font-weight: 700; font-size: 14px; }
-    .btn-outline { border: 1px solid rgba(255,255,255,0.45); color: #fff; padding: 13px 26px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.45); color: #fff; padding: 13px 26px; border-radius: 8px; font-weight: 600; font-size: 14px; transition: background 0.2s; }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
 
     /* Highlights */
     .highlights { background: var(--dcs-light); border-bottom: 1px solid var(--border); padding: 32px 0; }
@@ -112,13 +113,14 @@
     .lb-prev { left: 12px; }
     .lb-next { right: 12px; }
 
-    /* Credentials */
+    /* Credentials & Profile Download */
     .cred-section { background: var(--dcs-navy); color: #fff; padding: 70px 0; }
     .cred-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 36px; }
     .cred-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); border-radius: 14px; padding: 24px; }
     .cred-card h3 { font-size: 18px; margin-bottom: 4px; }
     .cred-sub { font-size: 12px; color: #93C5FD; margin-bottom: 12px; }
     .cred-card p { font-size: 14px; color: #DBEAFE; }
+    .profile-banner { margin-top: 36px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 14px; padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 
     /* Contact */
     .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; }
@@ -184,6 +186,7 @@
       <div class="hero-actions">
         <a href="#contact" class="btn-white">Request a Project Quote</a>
         <a href="#projects" class="btn-outline">View Project Portfolio</a>
+        <a href="assets/DCS-Company-Profile-2026.pdf" download class="btn-outline">&#11015; Download Company Profile (PDF)</a>
       </div>
     </div>
   </section>
@@ -334,7 +337,7 @@
         <!-- 5. Petron (1 photo) -->
         <div class="project-card" data-category="industrial">
           <div class="carousel-box" data-prefix="petron" data-count="1" data-title="Petron Terminal Office &amp; Mess Hall (Vitas, Tondo, Manila)">
-            <img src="assets/petron-1.jpg" alt="Petron Terminal Office &amp; Mess Hall" />
+            <img src="assets/petron-1.jpg" alt="Petron Terminal Office & Mess Hall" />
             <div class="carousel-fallback">Petron Terminal Office &amp; Mess Hall</div>
           </div>
           <div class="project-body">
@@ -456,6 +459,14 @@
           <div class="cred-sub">Municipality of Rodriguez, Rizal</div>
           <p>Renewed and active 2026 Business Permit issued by the Business Permits and Licensing Office.</p>
         </div>
+      </div>
+
+      <div class="profile-banner">
+        <div>
+          <h3 style="font-size: 18px; margin-bottom: 4px;">Need Our Full Accreditation &amp; Project Reference Packet?</h3>
+          <p style="font-size: 14px; color: #DBEAFE;">Download the complete 2026 DECSUM Construction Services Company Profile for vendor accreditation and bidding.</p>
+        </div>
+        <a href="assets/DCS-Company-Profile-2026.pdf" download class="btn-white">&#11015; Download PDF Profile</a>
       </div>
     </div>
   </section>
